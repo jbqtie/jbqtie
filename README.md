@@ -21,4 +21,9 @@ I am a passionate IT student at Xavier University - Ateneo de Cagayan, driven by
 - 🌟 Completed Git & GitHub Setup 2024
 - 🔭 I’m currently working on my final API project.
 
+## 🌟 Fun Fact about me
+- Loves to perform in front of an audience
+- Loves reading books
+- Loves playing musical instruments
+
 Thanks for stopping by!
